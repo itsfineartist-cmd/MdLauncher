@@ -1,0 +1,6 @@
+{
+  "name": "MD Productivity Launcher",
+  "description": "Minimalist dark Android launcher home screen with clock, weather, day progress, category shortcuts, Zikr counter, audio player, and quick app dock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
